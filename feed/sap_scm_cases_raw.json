@@ -252,6 +252,13 @@
     "desc": "Martur Fompak, a Sapphire Innovation Award Winner, partnered with SAP to integrate humanoid robots into standard warehouse and line‑feeding processes, using physical and agentic AI to autonomously pick, transport, and sequence materials in real time based on SAP business context, improving efficiency, scalability, and worker ergonomics. Solutions include physical AI from SAP, SAP extended warehouse management (EWM), and SAP Joule."
   },
   {
+    "t": "ArcelorMittal: Forging toward global packaging compliance with clarity and confidence",
+    "u": "/documents/2026/04/de0c0959-4c7f-0010-bca6-c68f7e60039b.html",
+    "d": "Apr 27, 2026, 1:20:04 PM",
+    "pd": "Apr 22, 2026, 2:55:35 PM",
+    "desc": "Learn how steel manufacturer ArcelorMittal is mitigating risk around packaging-reporting regulations by digitalizing the accurate calculation of packaging fees and taxes across global markets with SAP Responsible Design and Production."
+  },
+  {
     "t": "Broad-Ocean Motor: Enabling big-picture decision-making across operations and innovation",
     "u": "/documents/2026/04/ba340df3-4a7f-0010-bca6-c68f7e60039b.html",
     "d": "Apr 20, 2026, 2:30:07 PM",
@@ -341,6 +348,13 @@
     "d": "Mar 3, 2026, 7:10:03 PM",
     "pd": "Mar 3, 2026, 2:09:08 AM",
     "desc": "Finalist in the Supply Chain Catalyst category: Al Hatab Foods has transformed its production from reactive baking to autonomous manufacturing using SAP Digital Manufacturing. By integrating real-time signals from Mettler Toledo hardware with SAP S/4HANA and SAP BTP, the company has reduced production waste by 35%, increased production by 25%, and achieved real-time visibility and analytics, ensuring their promise of freshness with millisecond precision. Entry 26001"
+  },
+  {
+    "t": "CENIBRA: Tracing supply chain visibility from forest to finish",
+    "u": "/documents/2026/03/5c90083b-417f-0010-bca6-c68f7e60039b.html",
+    "d": "Mar 3, 2026, 7:00:04 AM",
+    "pd": "Mar 2, 2026, 7:56:35 PM",
+    "desc": "Read how CENIBRA, Brazilian producer of bleached eucalyptus pulp, is enhancing compliance with the European Union Deforestation Regulation through a structured process for supply chain traceability and transparency enabled by SAP Green Token."
   },
   {
     "t": "KNAPP. - SAP Innovation Awards 2026",
@@ -586,6 +600,13 @@
     "d": "Sep 25, 2025, 7:10:02 AM",
     "pd": "Sep 24, 2025, 3:50:38 PM",
     "desc": "Learn how SAP Digital Manufacturing provides RAUMEDIC with added value over and above the MES functionalities known today."
+  },
+  {
+    "t": "CP Foods: Cultivating a &lsquo;Kitchen of the World&rsquo; through sustainability innovation",
+    "u": "/documents/2025/09/80c15bd6-207f-0010-bca6-c68f7e60039b.html",
+    "d": "Sep 23, 2025, 6:20:05 AM",
+    "pd": "Sep 16, 2025, 1:00:44 PM",
+    "desc": "Read how CP Foods implemented SAP Sustainability solutions to streamline greenhouse gas data collection, generate strategic insights, enable greater compliance, and enhance traceability from farm to table."
   },
   {
     "t": "LESER: Exploring the future of Digital Twin with SAP Business Network Asset Collaboration solution",
@@ -873,6 +894,13 @@
     "d": "Feb 20, 2025, 4:10:01 PM",
     "pd": "Feb 20, 2025, 3:55:25 PM",
     "desc": "RAUMEDIC has big plans for its global network of production facilities, including a rollout of SAP Digital Manufacturing to all of its plants worldwide by 2028. &ldquo;Try out new innovative software and implement them quickly,&rdquo; RAUMEDIC&rsquo;s Christian Vogler told SAP&rsquo;s Winning Insights. &ldquo;So, if they fail, they should fail fast; and if they succeed, they can benefit from them for a longer time.&rdquo; For the German med-tech and pharma solutions provider, technology is a key factor in reducing daily workloads, according to Vogler. This frees time for more important tasks. Learn more: https://news.sap.com/?p=230577"
+  },
+  {
+    "t": "HARTING Technology Group: Connecting innovation to a smarter, greener future",
+    "u": "/documents/2025/02/4a2a9230-f47e-0010-bca6-c68f7e60039b.html",
+    "d": "Feb 13, 2025, 7:40:01 AM",
+    "pd": "Feb 12, 2025, 6:34:58 PM",
+    "desc": "Read How HARTING Technology Group is using SAP Sustainability solutions to provide clear, reliable insights on how to cut waste, stay compliant, and build cleaner, smarter operations."
   },
   {
     "t": "NSK optimizes supply chain processes with SAP",
