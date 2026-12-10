@@ -1,5 +1,47 @@
 [
   {
+    "t": "Why D&ouml;hler Has Trusted SAP Since 2008 &mdash; And What's Changing Now 🔄",
+    "u": "/assetdetail/2026/12/da7659e3-797f-0010-bca6-c68f7e60039b.html",
+    "d": "Dec 9, 2026, 10:30:13 PM",
+    "pd": "Dec 9, 2026, 8:25:19 AM",
+    "desc": "When you already run SAP across nearly every business area, the next move is clear. D&ouml;hler has been using SAP in their product development since 2008 &mdash; and now with SAP Integrated Product Development (IPD), they're tackling their two biggest challenges head on: mastering specification versioning and making the handover to manufacturing smoother, faster, and more efficient than ever."
+  },
+  {
+    "t": "Digitalize maintenance processes in a  global manufacturing environment",
+    "u": "/documents/2026/12/7c6b59e3-797f-0010-bca6-c68f7e60039b.html",
+    "d": "Dec 9, 2026, 10:30:07 PM",
+    "pd": "Dec 9, 2026, 2:03:10 PM",
+    "desc": "Miba develops and produces function-critical components for applications along the entire energy value chain. At 31 production sites worldwide, over 7,500 employees manufacture technologies for vehicles, ships, aircraft, construction and agricultural machinery, wind turbines or power grids.With SAP Field Service and Asset Management Miba transformed maintenance operations: from manual processes to automated dispatching, mobile execution, and seamless collaboration with production."
+  },
+  {
+    "t": "DOVISTA reduces field service costs while  improving customer experience",
+    "u": "/documents/2026/12/2656fcdd-797f-0010-bca6-c68f7e60039b.html",
+    "d": "Dec 9, 2026, 8:00:10 PM",
+    "pd": "Dec 7, 2026, 9:58:26 AM",
+    "desc": "Headquartered in Horsens, Denmark, DOVISTA develops and manufactures quality windows and doors, bringing together 13 brands across 10 European markets as part of the VKR Group, with approximately 7,000 employees.NTT DATA implemented SAP Field Service and Asset Management integrated with SAP Cloud ERP and SAP Service Cloud, connecting the full service process end to end. The structured data now flowing across operations is also opening new ground: DOVISTA is exploring how AI can identify recurring product issues, improve quality, and unlock further efficiencies."
+  },
+  {
+    "t": "DOVISTA reduces field service costs while  improving customer experience",
+    "u": "/documents/2026/12/0248fcdd-797f-0010-bca6-c68f7e60039b.html",
+    "d": "Dec 9, 2026, 8:00:10 PM",
+    "pd": "Dec 7, 2026, 10:07:27 AM",
+    "desc": "Headquartered in Horsens, Denmark, DOVISTA develops and manufactures quality windows and doors, bringing together 13 brands across 10 European markets as part of the VKR Group, with approximately 7,000 employees.NTT DATA implemented SAP Field Service and Asset Management integrated with SAP Cloud ERP and SAP Service Cloud, connecting the full service process end to end. The structured data now flowing across operations is also opening new ground: DOVISTA is exploring how AI can identify recurring product issues, improve quality, and unlock further efficiencies."
+  },
+  {
+    "t": "Lee Kum Kee: Unifying global operations for smarter, faster growth",
+    "u": "/documents/2026/12/3e6854d4-797f-0010-bca6-c68f7e60039b.html",
+    "d": "Dec 9, 2026, 3:30:10 PM",
+    "pd": "Dec 8, 2026, 10:06:08 AM",
+    "desc": "Lee Kum Kee unified its global operations on a single SAP Cloud ERP backbone&mdash;migrating from ECC to S/4HANA and extending across BTP, IBP, SuccessFactors and Ariba in one big-bang go-live, standardizing processes across 100+ countries and drive faster, smarter, data-driven growth."
+  },
+  {
+    "t": "Building the foundation for autonomous asset management with SAP Asset Performance Management",
+    "u": "/documents/2026/12/02bc09d0-797f-0010-bca6-c68f7e60039b.html",
+    "d": "Dec 9, 2026, 1:30:09 PM",
+    "pd": "Dec 3, 2026, 9:05:27 AM",
+    "desc": "Learn how Equinor is transforming maintenance through its NexUs program by using SAP Asset Performance Management (SAP APM) to automate condition-based maintenance, analyzing sensor data daily and triggering maintenance actions when equipment health declines."
+  },
+  {
     "t": "CENIBRA: Tracing supply chain visibility from forest to finish",
     "u": "/assetdetail/2026/04/1648c29f-797f-0010-bca6-c68f7e60039b.html",
     "d": "Dec 8, 2026, 3:00:12 PM",
@@ -966,220 +1008,339 @@
     "desc": "Read how Siemens Energy gives technicians all the data they need to resolve customer issues at their fingertips with SAP Field Service Management."
   },
   {
-    "t": "SAP Value Story - Microsoft IBP",
-    "u": "/documents/2024/11/aadd1424-e37e-0010-bca6-c68f7e60039b.html",
-    "d": "Nov 20, 2024, 1:40:08 PM",
-    "pd": "Nov 5, 2024, 1:59:10 PM",
-    "desc": "See how Microsoft transformed its reactive, high-touch supply chain to real time and predictive, helping substantially reduce its finished goods inventory and avoid inventory risks."
+    "t": "SBB: How Does a Rail Company Use an Intelligent Platform to Move More Passengers in Comfort and Safety?",
+    "u": "/documents/2020/02/0cc134ec-847d-0010-87a3-c30de2ffd8ff.html",
+    "d": "Feb 14, 2020, 3:09:18 PM",
+    "pd": "Feb 14, 2020, 2:46:36 PM",
+    "desc": "Learn how Swiss company SBB AG optimized operations to run its locomotive fleet more efficiently, maximizing productivity and streamlining processes to deliver quality customer experiences with trains that are safe, on time, and in excellent condition."
   },
   {
-    "t": "Transforming Innovation: Sunny Sky&rsquo;s Journey with SAP S/4HANA Cloud",
-    "u": "/assetdetail/2024/11/760eb923-e37e-0010-bca6-c68f7e60039b.html",
-    "d": "Nov 20, 2024, 1:30:02 PM",
-    "pd": "Nov 19, 2024, 5:20:04 PM",
-    "desc": "Discover how Sunny Sky Products, a global leader in flavor and beverage innovation, overcame operational silos and inefficiencies by embracing SAP S/4HANA Cloud Public Edition. Facing challenges with seven disparate ERP systems, the company sought a unified, scalable solution to streamline their supply chain, enhance decision-making, and prepare for future growth.With the help of SI Partner, Cognitus, watch how SAP&rsquo;s cutting-edge technology helped Sunny Sky unlock new possibilities and deliver value faster than ever before."
+    "t": "Sensirion is an Intelligent Enterprise with SAP",
+    "u": "/assetdetail/2020/02/18661592-847d-0010-87a3-c30de2ffd8ff.html",
+    "d": "Feb 13, 2020, 9:04:57 AM",
+    "pd": "Feb 11, 2020, 10:38:15 AM",
+    "desc": "Sensirion, a Swiss sensor company, wanted to stay ahead of the curve to keep up with their customers' rapidly changing needs building the Internet of Things. That could only happen if data moved seamlessly across all their systems. Learn how Sensirion became an intelligent enterprise with SAP, ready to meet the demands of the future."
   },
   {
-    "t": "Going Public - Sunny Sky Products",
-    "u": "/assetdetail/2024/11/bade121f-e37e-0010-bca6-c68f7e60039b.html",
-    "d": "Nov 20, 2024, 11:20:02 AM",
-    "pd": "Nov 19, 2024, 5:03:49 PM",
-    "desc": "Hear from the CFO of Sunny Sky Products, a global leader in flavor and beverage innovation, on how they overcame operational silos and inefficiencies by embracing SAP S/4HANA Cloud Public Edition. Facing challenges with seven disparate ERP systems, the company sought a unified, scalable solution to streamline their supply chain, enhance decision-making, and prepare for future growth."
+    "t": "Sensirion: How is an Integrated Business System Laying the Foundation for a More Intelligent Future?",
+    "u": "/assetdetail/2020/02/420c6879-847d-0010-87a3-c30de2ffd8ff.html",
+    "d": "Feb 12, 2020, 2:23:44 PM",
+    "pd": "Feb 4, 2020, 1:43:00 PM",
+    "desc": "Find out how Sensirion, a leading producer of smart sensors for a variety of high-tech industries, has streamlined its operations with one fully integrated system from warehouse to finance."
   },
   {
-    "t": "STIHL AG: Optimizing operations across borders with real-time order-based synchronized planning for production",
-    "u": "/documents/2024/11/e298ddea-e27e-0010-bca6-c68f7e60039b.html",
-    "d": "Nov 19, 2024, 11:00:13 AM",
-    "pd": "Nov 18, 2024, 3:45:35 PM",
-    "desc": "Read how STIHL is introducing real-time order-based synchronized planning for production with the SAP Integrated Business Planning for Supply Chain solution and SAP S/4HANA - building a foundation for truly global network planning to increase operational efficiency across all subsidiaries."
+    "t": "Consorcio Industrial de Alimentos S.A. (CIAL)",
+    "u": "/dam/site/sapcom/multimedia/2020/02/be7bf721-847d-0010-87a3-c30de2ffd8ff.mp4",
+    "d": "Feb 11, 2020, 12:35:00 PM",
+    "pd": "Feb 7, 2020, 6:37:00 PM",
+    "desc": "CIAL is one of the largest food factories in Chile.  With SAP the company has achieved improvement of the demand forecast by 10% and optimized their production process."
   },
   {
-    "t": "Zespri: Business Transformation from Orchard to Plate with RISE with SAP",
-    "u": "/assetdetail/2024/11/ae339c94-e17e-0010-bca6-c68f7e60039b.html",
-    "d": "Nov 12, 2024, 7:30:02 PM",
-    "pd": "Nov 8, 2024, 11:19:13 AM",
-    "desc": "Learn how New Zealand-based Zespri, the largest marketer of kiwi fruit and a 20+ year customer of SAP is using SAP S/4HANA Cloud Private Edition, SAP Integrated Business Planning,  SAP Commerce Cloud, and more to transform their business processes."
+    "t": "KAESER KOMPRESSOREN: How Will a Leading Compressor Company Reinvent Sales with a Digital Twin?",
+    "u": "/documents/2020/02/ae761b82-837d-0010-87a3-c30de2ffd8ff.html",
+    "d": "Feb 7, 2020, 2:23:23 PM",
+    "pd": "Feb 7, 2020, 2:05:03 PM",
+    "desc": "Learn how a leader in compressed air products and services integrated a digital twin into its sales processes to increase efficiency, break down silos, and improve the sales experience for customers worldwide."
   },
   {
-    "t": "Topsoe: Transforming product manufacturing processes to ensure a better future with SAP Digital Manufacturing",
-    "u": "/documents/2024/11/403bbf88-e07e-0010-bca6-c68f7e60039b.html",
-    "d": "Nov 7, 2024, 2:42:24 PM",
-    "pd": "Nov 6, 2024, 3:47:45 PM",
-    "desc": "Learn how Topsoe A/S transformed its operations with a manufacturing execution system that supports risk-resilient manufacturing operations offered by the SAP Digital Manufacturing solution."
+    "t": "CIAL: How Does Better Demand Planning and Supply Chain Response Help a Food Maker Bring Home the Bacon?",
+    "u": "/documents/2020/02/24581c1b-837d-0010-87a3-c30de2ffd8ff.html",
+    "d": "Feb 5, 2020, 3:36:17 PM",
+    "pd": "Feb 5, 2020, 2:07:16 PM",
+    "desc": "Learn how a leading food supplier in South America fully integrated supply demand and production to help ensure that its customers get the highest quality meats delivered on time. "
   },
   {
-    "t": "Microsoft: Enabling Predictive Planning Capabilities with the SAP Integrated Business Planning for Supply Chain Solution",
-    "u": "/documents/2024/01/42f3f146-e07e-0010-bca6-c68f7e60039b.html",
-    "d": "Nov 6, 2024, 8:00:05 AM",
-    "pd": "Jan 23, 2024, 9:54:44 AM",
-    "desc": "See how Microsoft transformed its reactive, high-touch supply chain to real time and predictive, helping substantially reduce its finished goods inventory and avoid inventory risks."
+    "t": "KHD Humboldt Wedag: How Does Modern Lifecycle Management Support Design Processes on Three Continents?",
+    "u": "/documents/2020/01/e26e36f6-817d-0010-87a3-c30de2ffd8ff.html",
+    "d": "Jan 31, 2020, 9:45:12 AM",
+    "pd": "Jan 30, 2020, 9:41:06 PM",
+    "desc": "Learn how KHD Humboldt Wedag helps its employees collaborate on design processes with SAP Product Lifecycle Management and SAP Engineering Control Center, so they can work globally to support the company's role as an industry leader."
   },
   {
-    "t": "Grundfos: Enabling more seamless processing of freight settlement documents with SAP Enterprise Support",
-    "u": "/documents/2024/10/a4bf2048-dc7e-0010-bca6-c68f7e60039b.html",
-    "d": "Oct 17, 2024, 11:20:03 AM",
-    "pd": "Oct 17, 2024, 10:17:22 AM",
-    "desc": "Read how Grundfos resolved solution issues and is enabling faster document processing with SAP Transportation Management thanks to SAP Enterprise Support."
+    "t": "Puget Sound Energy + Sodales Solutions Business Transformation Study",
+    "u": "/documents/2019/12/506ae2b4-807d-0010-87a3-c30de2ffd8ff.html",
+    "d": "Jan 24, 2020, 4:52:25 PM",
+    "pd": "Dec 11, 2019, 2:46:44 PM",
+    "desc": "Puget Sound Energy + Sodales Solutions: Taking Labor Relations to the Next Level with Sodales Solutions and SAP App Center"
   },
   {
-    "t": "Norte Energia: Transforming plant maintenance and service activities with SAP Field Service Management",
-    "u": "/documents/2024/10/865f23a3-d97e-0010-bca6-c68f7e60039b.html",
-    "d": "Oct 4, 2024, 7:50:02 AM",
-    "pd": "Oct 3, 2024, 6:00:13 PM",
-    "desc": "Learn how Norte Energia improved governance in maintenance processes, resulting in increased visibility and efficiency, using SAP Field Service Management."
+    "t": "Puget Sound Energy + Sodales Solutions Customer Reference",
+    "u": "/documents/2019/12/5c836cb5-807d-0010-87a3-c30de2ffd8ff.html",
+    "d": "Jan 24, 2020, 4:52:19 PM",
+    "pd": "Dec 11, 2019, 3:00:31 PM",
+    "desc": "Puget Sound Energy + Sodales Solutions: Taking Labor Relations to the Next Level with Sodales Solutions and SAP App Center"
   },
   {
-    "t": "State Trading Organization: Enhancing flexibility, scalability and efficiency with SAP Cloud solutions",
-    "u": "/assetdetail/2024/09/5813e644-d67e-0010-bca6-c68f7e60039b.html",
-    "d": "Sep 17, 2024, 2:00:06 PM",
-    "pd": "Sep 3, 2024, 10:41:23 AM",
-    "desc": "Introducing Ismail Mifrah, CEO of State Trading Organization, the largest trading organization in the Maldives. With a mission to provide essential goods and services, STO is revolutionizing the customer experience with AI and IoT sensors. Their digital transformation journey with SAP technology is just beginning, promising endless opportunities for innovation."
+    "t": "Sensirion: How Does a Strategic Shop Floor Transform Production to Meet the Needs of a Booming Industry?",
+    "u": "/documents/2020/01/3e61df28-807d-0010-87a3-c30de2ffd8ff.html",
+    "d": "Jan 21, 2020, 11:03:03 PM",
+    "pd": "Jan 16, 2020, 7:52:39 PM",
+    "desc": "Find out how Sensirion, a leading producer of smart sensors for a variety of high-tech industries, prepared for an increase in demand by simplifying the complex system landscape of its shop floor."
   },
   {
-    "t": "Shiseido: Building a technology foundation to deliver beauty innovations for a better world",
-    "u": "/assetdetail/2024/09/9cddbecd-d47e-0010-bca6-c68f7e60039b.html",
-    "d": "Sep 10, 2024, 7:10:01 AM",
-    "pd": "Sep 10, 2024, 5:05:50 AM",
-    "desc": "Explore Shiseido&rsquo;s journey to becoming a true global beauty company, fuelled by the power of SAP solutions. With its business running on a single instance of S/4HANA, Shiseido aims to achieve full visibility across its global value chain, ensuring product availability and operational excellence. Additionally, SAP SuccessFactors supports their comprehensive HR and talent management, empowering their workforce worldwide."
+    "t": "Hirschmann: How Does Cutting-Edge Technology Help Build the Future of the Automotive Industry?",
+    "u": "/documents/2020/01/4660301d-7f7d-0010-87a3-c30de2ffd8ff.html",
+    "d": "Jan 16, 2020, 6:51:16 PM",
+    "pd": "Jan 16, 2020, 5:45:29 PM",
+    "desc": "Learn how a leading Austrian automotive company improved operational visibility, increased reliability and traceability, and optimized manufacturing processes with the SAP Manufacturing Execution application."
   },
   {
-    "t": "aquatherm: Connecting the shop floor and the top floor for real-time operational insights with SAP Digital Manufacturing",
-    "u": "/documents/2024/06/d0f6f7b8-c27e-0010-bca6-c68f7e60039b.html",
-    "d": "Jun 12, 2024, 10:00:20 AM",
-    "pd": "Jun 12, 2024, 8:15:26 AM",
-    "desc": "Explore how aquatherm boosts the visibility of manufacturing operations, empowering stakeholders with data-driven insights."
+    "t": "LLC Drogery Retail: How Can a Pilot Prototype Usher In Accurate Forecasting and Minimal Inventory?",
+    "u": "/dam/site/sapcom/docs/2020/01/c849f07e-7e7d-0010-87a3-c30de2ffd8ff.pdf",
+    "d": "Jan 13, 2020, 4:16:50 PM",
+    "pd": "Jan 13, 2020, 4:00:04 PM",
+    "desc": "Take a look at how this Russian retailer of consumer products facilitated accurate forecasting and minimal inventory by running a pilot with SAP Integrated Business Planning applications for demand and for inventory. Find out how SAP Digital Business Services and partner Dvigex helped."
   },
   {
-    "t": "CENTILLION: Freeing teams to innovate by moving ERP systems to the cloud",
-    "u": "/assetdetail/2024/05/6e2ff350-bd7e-0010-bca6-c68f7e60039b.html",
-    "d": "May 16, 2024, 2:24:03 PM",
-    "pd": "May 16, 2024, 12:48:48 PM",
-    "desc": "CENTILLION hires proactive people who are eager to develop in a high tech environment. Bydigitalizing manufacturing and business operations using RISE with SAP S/4HANA Cloud Private Edition, the company has empowered these innovators to focus on what matters for customers and grow the business."
+    "t": "LLC Drogery Retail: Automating Demand Forecasting with SAP Integrated Business Planning Applications",
+    "u": "/dam/site/sapcom/docs/2020/01/bc32f07e-7e7d-0010-87a3-c30de2ffd8ff.pdf",
+    "d": "Jan 13, 2020, 4:16:49 PM",
+    "pd": "Jan 13, 2020, 4:07:14 PM",
+    "desc": "See how this major Russian retailer increased by up to 96% its in-store on-shelf availability of personal care products by implementing SAP Integrated Business Planning applications for demand and for inventory. Read how partner Dvigex and SAP Advisory Services helped."
   },
   {
-    "t": "Preh: Optimizing Cost Management with SAP Product Lifecycle Costing",
-    "u": "/documents/2024/05/c492e9a3-ba7e-0010-bca6-c68f7e60039b.html",
-    "d": "May 3, 2024, 5:45:10 AM",
-    "pd": "May 2, 2024, 2:50:09 PM",
-    "desc": "Learn how Preh can now work with suppliers to refine product designs and make offerings more competitive, thanks to SAP Product Lifecycle Costing."
+    "t": "KAESER KOMPRESSOREN: How Does Digitalized Design Increase Accuracy and Speed Product Delivery?",
+    "u": "/documents/2020/01/f21a58ea-7d7d-0010-87a3-c30de2ffd8ff.html",
+    "d": "Jan 10, 2020, 7:14:15 PM",
+    "pd": "Jan 10, 2020, 6:56:58 PM",
+    "desc": "Learn how KAESER KOMPRESSOREN, a leading manufacturer and supplier of compressed air solutions, streamlined the design process for new products with a centralized solution that supports collaboration and productivity."
   },
   {
-    "t": "BYK: Better Predicting Demand in Ever-Changing Times with Demand Planning Software in the Cloud",
-    "u": "/documents/2024/03/9ed905e8-b17e-0010-bca6-c68f7e60039b.html",
-    "d": "Mar 20, 2024, 7:45:13 PM",
-    "pd": "Mar 20, 2024, 7:36:39 PM",
-    "desc": "See how chemicals supplier BYK-Chemie is enabling precise and accurate demand planning with a single source of truth and improved data and transparency for its sales, operations, and demand-planning processes."
+    "t": "ASG: How Does a Spirits Maker Support Business Growth by Distilling Data Across Its System Landscape?",
+    "u": "/dam/site/sapcom/docs/2020/01/52da2779-7d7d-0010-87a3-c30de2ffd8ff.pdf",
+    "d": "Jan 8, 2020, 2:30:25 PM",
+    "pd": "Jan 7, 2020, 8:54:48 PM",
+    "desc": "Learn how Russian vodka producer Alcohol Siberian Group (ASG) implemented world-class technology innovations from SAP to digitalize its business and help meet its five-year goal of doubling the company's spirits sales in Russia and abroad."
   },
   {
-    "t": "Shutterfly: Adopting SAP Integrated Business Planning for Supply Chain to enable product customization and satisfaction at scale",
-    "u": "/documents/2024/02/220ca1c6-a97e-0010-bca6-c68f7e60039b.html",
-    "d": "Feb 9, 2024, 9:45:19 AM",
-    "pd": "Feb 9, 2024, 9:23:40 AM",
-    "desc": "Find out how Shutterfly optimized order forecasting with accuracy, predictability, and increased customer satisfaction as well as improved operations and planning for stakeholder teams with integrated tools and analytics."
+    "t": "BITZER: How Could an International Company Digitize Its Global Sales Operations?",
+    "u": "/documents/2020/01/0892943b-7c7d-0010-87a3-c30de2ffd8ff.html",
+    "d": "Jan 2, 2020, 10:39:47 AM",
+    "pd": "Jan 2, 2020, 9:49:59 AM",
+    "desc": "Read how BITZER gained immediate global transparency across its sales operations with the ability to scale in line with its needs by deploying SAP Sales Cloud supported by SAP Digital Business Services."
   },
   {
-    "t": "SAP Innovation Awards 2024 - 4460 - Louisiana Pacific Corporation",
-    "u": "/documents/2024/01/5a04eca2-a77e-0010-bca6-c68f7e60039b.html",
-    "d": "Jan 29, 2024, 7:58:16 PM",
-    "pd": "Jan 29, 2024, 6:11:57 PM",
-    "desc": "By using advanced algorithms, LP is optimizing its cost to serve and ability to meet customer demands. The planners are empowered to make decisions of highest profitability for exceptions that the machine is not able to allocate."
+    "t": "CATL: Expanding Production Through Automation with SAP Manufacturing Suite",
+    "u": "/documents/2019/12/72e29d47-7a7d-0010-87a3-c30de2ffd8ff.html",
+    "d": "Dec 23, 2019, 5:22:41 PM",
+    "pd": "Dec 23, 2019, 5:02:34 PM",
+    "desc": "Take a look at how this Chinese manufacturer of lithium-ion batteries increased its production capacity to meet growing worldwide demand by deploying SAP Manufacturing Suite. Find out how it was able to accelerate production processes while meeting high quality standards."
   },
   {
-    "t": "Hitachi Energy: enhanced supply chain management based on SAP S/4HANA",
-    "u": "/assetdetail/2024/01/d0e07dce-a67e-0010-bca6-c68f7e60039b.html",
-    "d": "Jan 25, 2024, 6:59:20 PM",
-    "pd": "Jan 25, 2024, 11:33:45 AM",
-    "desc": "Hitachi Energy Ltd. relies on SAP Transportation Management and SAP Business Network Freight Collaboration to build a common platform. The goal: global standards and processes for better visibility and compliance."
+    "t": "CATL: How Does a Next-Generation Manufacturing Platform Tackle Climate Change?",
+    "u": "/documents/2019/12/5cfb2d41-7a7d-0010-87a3-c30de2ffd8ff.html",
+    "d": "Dec 23, 2019, 4:43:30 PM",
+    "pd": "Dec 23, 2019, 2:10:07 PM",
+    "desc": "Take a look at how this Chinese manufacturer of lithium-ion batteries established an intelligent manufacturing platform that supports process automation and enables detailed monitoring at every stage of the production process. Learn how implementing SAP Manufacturing Suite running on SAP HANA was key."
   },
   {
-    "t": "SAP Innovation Awards 2024 - 4481 - SMA Solar Technology AG",
-    "u": "/documents/2024/01/8ec854a7-a67e-0010-bca6-c68f7e60039b.html",
-    "d": "Jan 25, 2024, 7:17:26 AM",
-    "pd": "Jan 24, 2024, 9:04:33 PM",
-    "desc": "Business Innovator Winner: SMA Solar Technology AG is paving the way for the future of energy supply with a modernized digital foundation. The company has created a platform that integrates SAP S/4HANA Cloud Private Edition, the SAP Digital Manufacturing solution, and other SAP and third-party solutions. Guided by the Cloud Success Services team from SAP, this transition is setting the stage for a 15% increase in workforce productivity and a 10% reduction in costs and stock turnover."
+    "t": "BITZER: How Can an Agile Approach to Developing a Digital Asset Network Lead to Outstanding Customer Focus?",
+    "u": "/documents/2019/12/4c7d38a7-797d-0010-87a3-c30de2ffd8ff.html",
+    "d": "Dec 20, 2019, 2:49:43 PM",
+    "pd": "Dec 20, 2019, 2:21:07 PM",
+    "desc": "Read how BITZER worked with SAP Digital Business Services to develop a digital asset network. Learn how the network, based on SAP Asset Intelligence Network and the SAP Leonardo IoT solution, has helped the IM&C company gain an edge in a rapidly changing and competitive market."
   },
   {
-    "t": "SAP Innovation Awards 2024 - 4346 - Partsimony Inc.",
-    "u": "/documents/2024/01/b21adea7-a67e-0010-bca6-c68f7e60039b.html",
-    "d": "Jan 25, 2024, 7:15:36 AM",
-    "pd": "Jan 24, 2024, 9:16:27 PM",
-    "desc": "Partsimony is revolutionizing the way organizations turn designs into manufactured products with less time, money, and frustration than ever before."
+    "t": "SASREF: Taking Leadership in the Oil and Gas Industry to Transform Itself into a Digital Refinery",
+    "u": "/documents/2017/01/6c609095-a47c-0010-82c7-eda71af511fa.html",
+    "d": "Dec 19, 2019, 3:36:54 PM",
+    "pd": "Jan 24, 2017, 4:24:46 PM",
+    "desc": "Drill into how the Saudi Aramco Shell Refinery Company used SAP solutions to facilitate digital business transformation, achieving simplification, standardization, custom code reduction, and significant IT savings."
   },
   {
-    "t": "SAP Innovation Awards 2024 &ndash; 4434 - Stryker",
-    "u": "/documents/2024/01/aed3e365-a67e-0010-bca6-c68f7e60039b.html",
-    "d": "Jan 23, 2024, 3:08:06 PM",
-    "pd": "Jan 19, 2024, 4:23:59 PM",
-    "desc": "Learn how Stryker enhanced its procurement processes by implementing SAP Business Network and SAP Integrated Business Planning with Response to further enhance its SAP Ariba investments and increase supplier collaboration."
+    "t": "ZF Friedrichshafen: How Does a Global Tech Leader Integrate Manufacturing Processes with Business Operations?",
+    "u": "/documents/2019/12/16c52720-787d-0010-87a3-c30de2ffd8ff.html",
+    "d": "Dec 13, 2019, 6:20:41 AM",
+    "pd": "Dec 13, 2019, 12:02:26 AM",
+    "desc": "Read how ZF Friedrichshafen AG optimized overall effectiveness across 50 plants with the SAP Manufacturing Intelligence and Integration and SAP Extended Warehouse Management applications. Learn how it now uses real-time event processing and manufacturing Big Data in its operations."
   },
   {
-    "t": "SAP Innovation Awards 2024 -4459 - ABB Oy",
-    "u": "/documents/2024/01/ec290443-a67e-0010-bca6-c68f7e60039b.html",
-    "d": "Jan 23, 2024, 6:53:05 AM",
-    "pd": "Jan 22, 2024, 10:13:10 PM",
-    "desc": "Utilizing SAP Digital Manufacturing, SAP BTP and Cloud connectivity technologies, ABB was able to build modern intuitive user interfaces to simplify interactions for operator, implement quality control process with real-time equipment integration from cloud to shop floor. The project successfully replaced the old platform with modern systems and the latest technologies, leading to improvement in production productivity. SAP Digital Manufacturing is seamlessly synchronized with production process, ERP and shop floor equipments."
+    "t": "Lion: Digitalizing Enterprise Processes",
+    "u": "/assetdetail/2019/12/0022bfab-777d-0010-87a3-c30de2ffd8ff.html",
+    "d": "Dec 11, 2019, 10:33:03 AM",
+    "pd": "Dec 10, 2019, 1:54:39 PM",
+    "desc": "Integrated solutions from SAP help Lion to compete in a changing marketplace and put customers at the heart of the business."
   },
   {
-    "t": "SAP Innovation Awards 2024 &ndash; Entry ID 4421 - Coca-Cola Europacific Partners",
-    "u": "/documents/2024/01/b43460a6-a57e-0010-bca6-c68f7e60039b.html",
-    "d": "Jan 22, 2024, 7:26:26 AM",
-    "pd": "Jan 19, 2024, 7:14:10 PM",
-    "desc": "Business Innovator Winner: The Customer Demand &amp; Supply Planning program transformed the supply chain business with a new Target Operating Model, Process design enabled by implementing all modules of SAP Integrated Business Planning including Control Tower, Demand &amp; Demand Sensing; Response and Supply, Inventory optimization; and Sales and Operations Planning. This resulted in an integrated solution that is scalable and supports every aspect of demand &amp; supply chain planning."
+    "t": "Ypsomed: How Does a Leader in Medical Injection Systems Thrive by Infusing Key Processes with Product Data?",
+    "u": "/documents/2019/12/aa7a4fa5-777d-0010-87a3-c30de2ffd8ff.html",
+    "d": "Dec 10, 2019, 3:08:15 PM",
+    "pd": "Dec 5, 2019, 10:17:44 PM",
+    "desc": "Discover how Ypsomed AG is optimizing order management, purchasing, and manufacturing with integrated product documentation. Read how employees across functional areas can easily organize, classify, and retrieve product-related documents without delay using SAP 3D Visual Enterprise Author and SAP Engineering Control Center."
   },
   {
-    "t": "Hard Rental: Gaining the efficiency and agility to expand nimbly with SAP S/4HANA Cloud Public Edition",
-    "u": "/documents/2024/01/8694cb36-a57e-0010-bca6-c68f7e60039b.html",
-    "d": "Jan 17, 2024, 5:30:19 PM",
-    "pd": "Jan 17, 2024, 4:05:13 PM",
-    "desc": "Read how a leading IT hardware leasing company gained the efficiency and agility to expand rapidly across Latin America by deploying SAP S/4HANA Cloud Public Edition. Learn how the firm implemented the public edition in just five months across finance, sales, procurement, service, manufacturing, supply chain, asset management, and innovation and design operations."
+    "t": "Agripac: Optimizing Their Supply Chain To Meet Customer's Needs",
+    "u": "/dam/site/sapcom/multimedia/2019/12/dcabc176-767d-0010-87a3-c30de2ffd8ff.mp4",
+    "d": "Dec 5, 2019, 8:38:00 AM",
+    "pd": "Dec 3, 2019, 7:49:00 PM",
+    "desc": "How do you optimize your supply chain to meet your customer's needs? SAP has helped Agripac to have full control of the logistics so that the order can be delivered complete and on time. Now the inventory has been reduced significantly and that optimizes the chain supply management."
   },
   {
-    "t": "SAP Innovation Awards 2024 - 4356 - Hugo Boss",
-    "u": "/documents/2024/01/cc7ab935-a57e-0010-bca6-c68f7e60039b.html",
-    "d": "Jan 17, 2024, 5:22:03 PM",
-    "pd": "Jan 16, 2024, 9:40:39 PM",
-    "desc": "For retailers worldwide, Black Friday is the biggest sales event of the year. But in 2021, fashion icon HUGO BOSS experienced an order management system breakdown that turned Black Friday into a blackout. To avoid ever experiencing this again, HUGO BOSS resolved to implement an all-new digital warehouse management dashboard. Today, HUGO BOSS is an industry inspiring, tech-driven e-commerce retailer delivering world-class experiences to both its warehouse workers and its customers."
+    "t": "Why SAP?  Hear from Small and Midsize Businesses ",
+    "u": "/assetdetail/2019/12/fe057772-767d-0010-87a3-c30de2ffd8ff.html",
+    "d": "Dec 5, 2019, 7:40:45 AM",
+    "pd": "Dec 3, 2019, 8:04:19 PM",
+    "desc": "Hear from some leading companies why they chose SAP and how it's helped their company succeed.  This video features several SAP customers that talk about how their company has been able to grow, innovate, and better engage with customers.  "
   },
   {
-    "t": "SAP Innovation Awards 2024 -4456 - Walmart Mexico",
-    "u": "/documents/2024/01/4a7ce61a-a57e-0010-bca6-c68f7e60039b.html",
-    "d": "Jan 17, 2024, 10:34:48 AM",
-    "pd": "Jan 17, 2024, 4:15:02 AM",
-    "desc": "Walmart implemented the SAP Integrated Business Planning application for demand (SAP IBP for demand) to streamline existing business systems and simplify the planning framework. As a result, a comprehensive, integrated, and collaborative business planning process was established, eliminating risk of system breakdowns and reliance on e-mail exchanges and offline spreadsheets."
+    "t": "Agripac: How Does an Agribusiness Company Innovate to Grow New Business in Agricultural Supplies?",
+    "u": "/documents/2019/11/26d3c106-757d-0010-87a3-c30de2ffd8ff.html",
+    "d": "Nov 27, 2019, 2:40:51 PM",
+    "pd": "Nov 27, 2019, 2:14:35 PM",
+    "desc": "Read how agricultural company Agripac used SAP S/4HANA and SAP Integrated Business Planning to increase logistical effectiveness, optimize information sharing, and prepare the way for further SAP software implementation."
   },
   {
-    "t": "Zamora Company: Matching sustainability rules with SAP Responsible Design and Production",
-    "u": "/documents/2024/01/b8511af0-a37e-0010-bca6-c68f7e60039b.html",
-    "d": "Jan 11, 2024, 9:15:21 AM",
-    "pd": "Jan 10, 2024, 1:09:51 PM",
-    "desc": "Find out how Zamora Company reduced exposure to noncompliance risk with extended producer responsibility, or EPR, regulations with SAP Responsible Design and Production."
+    "t": "Liugong: How Is Integrated Manufacturing Helping a Building Equipment Maker Innovate Factory Operations?",
+    "u": "/documents/2019/11/1a5b19ac-747d-0010-87a3-c30de2ffd8ff.html",
+    "d": "Nov 26, 2019, 7:23:02 AM",
+    "pd": "Nov 25, 2019, 7:59:50 PM",
+    "desc": "Learn how a leading Chinese manufacturer implemented a central platform that connects all data and information flow across its business to improve production quality and overall efficiency and transparency."
   },
   {
-    "t": "Sappi: Modernizing transportation management with expert services and support",
-    "u": "/documents/2024/01/8ad3ed33-a27e-0010-bca6-c68f7e60039b.html",
-    "d": "Jan 2, 2024, 6:15:10 PM",
-    "pd": "Jan 2, 2024, 1:44:23 PM",
-    "desc": "Learn how SAP Services and Support managed a migration of SAP Transportation Management to SAP S/4HANA in a very structured way, taking the pressure and time constraints off the Sappi team."
+    "t": "Vivo Energy: Removing IT Landscape Complexity to Support Growth with SAP S/4HANA",
+    "u": "/documents/2019/11/5ea7624d-727d-0010-87a3-c30de2ffd8ff.html",
+    "d": "Nov 14, 2019, 7:21:17 AM",
+    "pd": "Nov 14, 2019, 1:12:41 AM",
+    "desc": "Learn how Vivo Energy has transformed its oil and gas business by converting to SAP S/4HANA and deploying cloud solutions from SAP for HR, customer experience management, and business planning, with the help of IBM Services."
   },
   {
-    "t": "Versuni: Exciting Customers and Driving Market Leadership Through an Innovative Global Transformation",
-    "u": "/documents/2023/12/3859122d-a17e-0010-bca6-c68f7e60039b.html",
-    "d": "Dec 28, 2023, 3:45:10 PM",
-    "pd": "Dec 28, 2023, 3:22:54 PM",
-    "desc": "Learn how Versuni modernized its IT environment and transformed itself to become more focused on lifetime customer engagements with help from SAP."
+    "t": "City of San Diego: How Is California’s Second-Largest City Integrating GIS with an In-Memory Data Platform to Enhance Safety Services?",
+    "u": "/dam/site/sapcom/docs/2019/11/386f8240-727d-0010-87a3-c30de2ffd8ff.pdf",
+    "d": "Nov 14, 2019, 7:16:39 AM",
+    "pd": "Nov 13, 2019, 6:19:28 PM",
+    "desc": "Review the benefits this California municipal government gained by connecting GIS technology with SAP S/4HANA and the SAP HANA platform using SAP Geo Enablement. Scan the apps it developed to improve city emergency services and enable residents to send task requests directly to the city's work order management system."
   },
   {
-    "t": "SAP Innovation Awards 2024 - 4305 - Votorantim Cimentos",
-    "u": "/documents/2023/12/08634e2d-9f7e-0010-bca6-c68f7e60039b.html",
-    "d": "Dec 19, 2023, 9:14:49 AM",
-    "pd": "Dec 18, 2023, 5:08:00 PM",
-    "desc": "With a 100+ year history, Votorantim Cimentos (VC) had an increasingly complex supply chain model. Integrated business planning challenges included: cyclical and sensitive demand to avoid product shortages (300,000+ customer sources), and Clinker Curve precision on when the maximum and minimum levels of inventory needed to be produced in a furnace (kiln), which is very costly to turn on and off. This VC initiative implemented SAP Integrated Business Planning (IBP) for Supply Chain to achieve optimal results in the areas of Planning (visible, predictive, and prescriptive decision support) and Innovation (leveraging SAP Artificial Intelligence (AI) technology for demand forecasting.)"
+    "t": "SAP Transportation Management at MAHLE Behr GmbH & Co. KG",
+    "u": "/dam/site/sapcom/multimedia/2019/11/444ee3fa-707d-0010-87a3-c30de2ffd8ff.mp4",
+    "d": "Nov 7, 2019, 1:14:00 PM",
+    "pd": "Nov 3, 2019, 6:00:00 PM",
+    "desc": "See how Mahle successfully runs SAP Transportation Management, reduces costs, increases  efficiency and gains full transparency of the whole transport network to plan, to control and to optimize it."
   },
   {
-    "t": "SAP Supply Chain Planning Success Stories",
-    "u": "/documents/2019/04/1adad382-467d-0010-87a3-c30de2ffd8ff.html",
-    "d": "Jul 1, 2022, 7:25:45 AM",
-    "pd": "Apr 1, 2019, 7:43:25 AM",
-    "desc": "SAP Supply Chain Planning Success Stories covering business leaders from various industries."
+    "t": "HP: Better Predicting Demand with SAP S/4HANA and SAP Integrated Business Planning",
+    "u": "/documents/2019/10/6624e2a0-6f7d-0010-87a3-c30de2ffd8ff.html",
+    "d": "Nov 1, 2019, 9:34:38 AM",
+    "pd": "Oct 31, 2019, 6:13:14 PM",
+    "desc": "Learn how HP Inc. enhanced its ability to predict demand and transitioned into a more nimble company with deeper insights and the ability to provide real-time supply chain information."
+  },
+  {
+    "t": "GROWMARK: How Can Updating Commodities Management Systems Help Grow an Intelligent Enterprise?",
+    "u": "/documents/2019/10/3e6a1ffb-6e7d-0010-87a3-c30de2ffd8ff.html",
+    "d": "Oct 28, 2019, 1:20:43 PM",
+    "pd": "Oct 28, 2019, 12:56:05 PM",
+    "desc": "Learn how GROWMARK better delivers approximately 2.3 million gallons of fuel to more than 200 cooperative members with a new commodity risk management solution that helps it support the agricultural industry."
+  },
+  {
+    "t": "HP: How Do You Overhaul Your Supply Chain to Expand Business Models and Improve Customer Experience?",
+    "u": "/documents/2019/09/7233c29c-697d-0010-87a3-c30de2ffd8ff.html",
+    "d": "Oct 1, 2019, 10:32:25 PM",
+    "pd": "Sep 30, 2019, 9:02:55 PM",
+    "desc": "Find out how HP, a worldwide leader in PCs and computer accessories, consistently wins in its industry by meeting changing customer demand. Learn how a world-class planning solution helps make it happen."
+  },
+  {
+    "t": "Syngenta: How do you improve customer satisfaction and loyalty while keeping crops healthy?",
+    "u": "/assetdetail/2019/09/4442648e-687d-0010-87a3-c30de2ffd8ff.html",
+    "d": "Sep 27, 2019, 8:24:38 AM",
+    "pd": "Sep 25, 2019, 1:02:30 PM",
+    "desc": "Learn how Syngenta uses SAP Integrated Business Planning to ensure the right amount of product gets to where their customers need it. If they have stockouts, farmers will buy other products. With SAP solutions the company was able to improve demand planning, forecast future demand and produce the right amount of product."
+  },
+  {
+    "t": "Syngenta: How do you improve customer satisfaction and loyalty while keeping crops healthy?",
+    "u": "/assetdetail/2019/09/e2a8518d-687d-0010-87a3-c30de2ffd8ff.html",
+    "d": "Sep 27, 2019, 8:18:05 AM",
+    "pd": "Sep 25, 2019, 1:16:44 PM",
+    "desc": "Learn how Syngenta uses SAP Integrated Business Planning to ensure the right amount of product gets to where their customers need it. If they have stockouts, farmers will buy other products. With SAP solutions the company was able to improve demand planning, forecast future demand and produce the right amount of product."
+  },
+  {
+    "t": "Continental: How Can a Company Undergo a Transformation While Satisfying Increasing Customer Demand?",
+    "u": "/documents/2019/09/705effa5-687d-0010-87a3-c30de2ffd8ff.html",
+    "d": "Sep 27, 2019, 8:14:35 AM",
+    "pd": "Sep 24, 2019, 12:54:46 PM",
+    "desc": "Uncover how Continental meets growing customer demand, boosts operational planning, and improves equipment capacity planning with the SAP Integrated Business Planning solution and the assistance of the SAP Digital Business Services organization."
+  },
+  {
+    "t": "IEP Technologies - Customer Case Study",
+    "u": "/assetdetail/2019/03/f4ca2013-677d-0010-87a3-c30de2ffd8ff.html",
+    "d": "Sep 19, 2019, 12:53:01 PM",
+    "pd": "Mar 7, 2019, 9:56:42 AM",
+    "desc": "More time for customer facing activities thanks to less effort for scheduling"
+  },
+  {
+    "t": "Sartorius: How Does a Life Sciences Company Create New Efficiencies in R&D to Advance Medical Progress?",
+    "u": "/documents/2019/09/80a4895f-657d-0010-87a3-c30de2ffd8ff.html",
+    "d": "Sep 10, 2019, 7:01:13 PM",
+    "pd": "Sep 10, 2019, 6:40:38 PM",
+    "desc": "Find out how Sartorius, a leading international partner of biopharmaceutical research and the life sciences industry, optimized product development with a single view of all product data, improving quality management and efficiency."
+  },
+  {
+    "t": "MUFG Union Bank: How Can a Bank Invest in Financial Relationships Over the Long Term?",
+    "u": "/documents/2019/07/662daa19-5d7d-0010-87a3-c30de2ffd8ff.html",
+    "d": "Jul 31, 2019, 7:34:50 PM",
+    "pd": "Jul 31, 2019, 3:43:50 PM",
+    "desc": "Take a look at how this U.S. bank gained transparency over its contingent workforce through direct, real-time communications based on SAP Fieldglass Contingent Workforce Management. Get an idea how implementation partner MBO Partners helped it build a talent database of over 2,500 contractors introduced through referrals."
+  },
+  {
+    "t": "Lamb Weston: How Can You Satisfy Growing Demand While Sharpening Your Competitive Edge?",
+    "u": "/documents/2019/07/ece4da1a-5c7d-0010-87a3-c30de2ffd8ff.html",
+    "d": "Jul 26, 2019, 5:32:54 PM",
+    "pd": "Jul 26, 2019, 4:56:33 PM",
+    "desc": "Read how Lamb Weston / Meijer v.o.f.  deployed the SAP Integrated Business Planning solution with the assistance of Capgemini to enhance planning and decision-making while increasing its capacity for growth and innovation."
+  },
+  {
+    "t": "Bumble Bee Foods: How Does a Seafood Company Use Blockchain to Bring the Ocean Safely to Your Table?",
+    "u": "/dam/site/sapcom/docs/2019/07/bea49f12-597d-0010-87a3-c30de2ffd8ff.pdf",
+    "d": "Jul 11, 2019, 3:31:33 PM",
+    "pd": "Jul 11, 2019, 3:18:19 PM",
+    "desc": "Read how Bumble Bee Foods LLC worked with the SAP Innovative Business Solutions organization to deploy blockchain. Learn how this increased supply-chain transparency, enhancing the company's brand equity and sustainability."
+  },
+  {
+    "t": "Roy Hill: How Do You Predict Spare Parts Needs with Digital Asset, Inventory, and Demand Management?",
+    "u": "/documents/2019/07/42519075-577d-0010-87a3-c30de2ffd8ff.html",
+    "d": "Jul 3, 2019, 3:15:47 PM",
+    "pd": "Jul 3, 2019, 2:52:48 PM",
+    "desc": "Find out how Roy Hill is increasing asset and spare part availability, optimizing inventory, and improving supply chain collaboration by using SAP Integrated Business Planning to transition from a replenishment model to a demand-driven model for maintenance, repair, and overhaul."
+  },
+  {
+    "t": "Royal Greenland",
+    "u": "/documents/2019/06/a4f1b742-567d-0010-87a3-c30de2ffd8ff.html",
+    "d": "Jun 28, 2019, 6:21:38 AM",
+    "pd": "Jun 27, 2019, 3:51:50 PM",
+    "desc": "Find out how this Greenland fishery optimized its supply chain to anticipate demand better and reduce bottlenecks by introducing SAP Integrated Business Planning for demand. Get an idea how it saved its supply chain planning team three work days of effort per month."
+  },
+  {
+    "t": "Migros Aare: How Did a Leading Swiss Retailer Improve Its Supply Chain Agility Through Digitalization?",
+    "u": "/documents/2019/06/7e905bd6-557d-0010-87a3-c30de2ffd8ff.html",
+    "d": "Jun 25, 2019, 1:39:31 PM",
+    "pd": "Jun 25, 2019, 1:17:03 PM",
+    "desc": "Learn how leading Swiss retailer Migros Aare implemented comprehensive warehouse management and logistics solutions to improve process efficiency, streamline warehouse operations, and improve demand forecasting, ensuring the freshness of products in its stores."
+  },
+  {
+    "t": "Endress+Hauser: Improving SAP Engineering Control Center with the SAP Continuous Influence Program",
+    "u": "/documents/2019/06/4e45c6cd-557d-0010-87a3-c30de2ffd8ff.html",
+    "d": "Jun 25, 2019, 12:32:30 PM",
+    "pd": "Jun 25, 2019, 9:08:30 AM",
+    "desc": "Read how professional services company Endress+Hauser enhanced its SAP Engineering Control Center and SAP Continuous Influence by collaborating with SAP experts and customers through the SAP Continuous Influence program. "
+  },
+  {
+    "t": "Byton: How Does a Smart-Car Startup Build an Enterprise IT Platform to Hit the Ground Running/BTS",
+    "u": "/documents/2019/06/8657ed49-547d-0010-87a3-c30de2ffd8ff.html",
+    "d": "Jun 17, 2019, 10:50:50 PM",
+    "pd": "Jun 17, 2019, 8:20:54 PM",
+    "desc": "Install a central digital solution to support manufacturing, warehousing, logistics, sales, and service. Using SAP Advisory Services to deploy SAP S/4HANA and the SAP Extended Warehouse Management application has helped make automotive startup BYTON a more intelligent enterprise."
+  },
+  {
+    "t": "Roy Hill using SAP Digital Supply Chain and Intelligent Supply Chain for Assets",
+    "u": "/assetdetail/2019/06/10c6afbe-517d-0010-87a3-c30de2ffd8ff.html",
+    "d": "Jun 6, 2019, 12:46:27 PM",
+    "pd": "Jun 5, 2019, 4:44:46 AM",
+    "desc": "Hear SAP and mining customer Roy Hill discuss how to get optimal information flow based on real time information about each asset so that a set of assets in a mine or plant can collaborate, integrate and act on the analytical insights that the data provides.  "
+  },
+  {
+    "t": "DEUTZ AG: How Does an Engine Manufacturer Optimize PLM to Improve the Product Development Process?",
+    "u": "/documents/2019/05/28118d17-4f7d-0010-87a3-c30de2ffd8ff.html",
+    "d": "May 23, 2019, 7:41:39 AM",
+    "pd": "May 23, 2019, 12:30:01 AM",
+    "desc": "Learn how leading engine manufacturer DEUTZ AG optimized its product lifecycle management processes with SAP solutions to improve data accuracy and quality and eliminate process inefficiencies."
   }
 ]
