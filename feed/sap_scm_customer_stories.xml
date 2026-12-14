@@ -5,7 +5,21 @@
 <link>https://www.sap.com/hk/products/scm/customer-stories.html?sort=latest_desc</link>
 <description>Latest SAP SCM customer success stories (articles &amp; videos), newest first.</description>
 <language>en-us</language>
-<lastBuildDate>Sun, 13 Dec 2026 14:31:26 GMT</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 15:47:56 GMT</lastBuildDate>
+<item>
+<title>[Article] Restoring road logistics control through intelligent transportation management</title>
+<link>https://www.sap.com/hk/documents/2026/12/36a5d6d5-7a7f-0010-bca6-c68f7e60039b.html</link>
+<guid isPermaLink="true">https://www.sap.com/hk/documents/2026/12/36a5d6d5-7a7f-0010-bca6-c68f7e60039b.html</guid>
+<pubDate>Mon, 14 Dec 2026 15:30:38 GMT</pubDate>
+<description>This two-slide SAP customer story covers how Sasol Limited, a South African chemicals and energy company, transformed its road logistics using SAP S/4HANA Transportation Management, SAP Business Network for Logistics, and SAP GTT — implemented with Deloitte.Slide 1 highlights the shift from manual, visibility-poor operations to in-house digital transport management, achieving 87.9% OTIF delivery and 98% of road freight planned in SAP TM. Slide 2 showcases clean-core innovation built on SAP BAIP: an EPOD mobile app, real-time carrier capacity visibility, compliance-driven carrier ranking, and AI-powered freight invoice verification — with 81% of freight orders now trackable end-to-end.</description>
+</item>
+<item>
+<title>[Article] Richard Wolf is strengthening regulatory readiness with SAP S/4HANA for product compliance</title>
+<link>https://www.sap.com/hk/documents/2026/12/2a492acc-7a7f-0010-bca6-c68f7e60039b.html</link>
+<guid isPermaLink="true">https://www.sap.com/hk/documents/2026/12/2a492acc-7a7f-0010-bca6-c68f7e60039b.html</guid>
+<pubDate>Mon, 14 Dec 2026 11:00:09 GMT</pubDate>
+<description>Explore how Richard Wolf maintains high compliance standards while simplifying the task of reporting on materials used in the manufacturing of their products with SAP S/4HANA for product compliance.</description>
+</item>
 <item>
 <title>[Video] Why Döhler Has Trusted SAP Since 2008 — And What&#x27;s Changing Now 🔄</title>
 <link>https://www.sap.com/hk/assetdetail/2026/12/da7659e3-797f-0010-bca6-c68f7e60039b.html</link>
@@ -642,13 +656,6 @@
 <guid isPermaLink="true">https://www.sap.com/hk/assetdetail/2025/10/1ed4cfab-267f-0010-bca6-c68f7e60039b.html</guid>
 <pubDate>Wed, 22 Oct 2025 06:20:03 GMT</pubDate>
 <description>Asociación de Cooperativas Argentinas (ACA) turned to SAP Services &amp; Support to accelerate adoption of SAP Cloud ERP Private and strengthen its IT foundation. With the guidance of SAP experts and tailored how-to sessions, ACA empowered its teams to modernize operations, improve data quality, and enhance purchasing and financial management. The result is a more productive and innovation-driven organization that continues to benefit from faster adoption of SAP technologies.</description>
-</item>
-<item>
-<title>[Article] SAP Utilities Headline News - October 2025</title>
-<link>https://www.sap.com/hk/documents/2025/10/d87da45b-257f-0010-bca6-c68f7e60039b.html</link>
-<guid isPermaLink="true">https://www.sap.com/hk/documents/2025/10/d87da45b-257f-0010-bca6-c68f7e60039b.html</guid>
-<pubDate>Wed, 15 Oct 2025 17:40:04 GMT</pubDate>
-<description>This edition covers the SAP S/4HANA 2025 release, welcomes new co-leads for the Industries Business Unit Utilities, and shares success stories from Uniper, Ørsted, RWE, and more. It promotes the SAP for Energy &amp; Utilities Conference, Espresso Sessions, and insights into SAP Service Cloud, Field Service Management, and AI-driven innovation inviting readers to connect, learn, and shape the future of utilities.</description>
 </item>
 <item>
 <title>[Video] ARISE IIP strives to decarbonize Africa’s textile industry with SAP sustainability solutions</title>
